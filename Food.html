@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bloom & Bite — Colorful Restaurant</title>
+  <link rel="stylesheet" href="Food.css">
+</head>
+<body>
+  <div class="gradient-canvas" aria-hidden="true"></div>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">B</div>
+        <div>
+          <h1>Bloom & Bite</h1>
+          <div class="muted">Fresh • Vibrant • Joyful</div>
+        </div>
+      </div>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a class="cta btn neon" href="#reserve">Reserve</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="card card-flip">
+          <div class="card-inner">
+            <img src="food4.png" alt="Garden Rainbow Bowl">
+            <h2>Come taste color.</h2>
+            <p>Seasonal plates, playful cocktails and desserts that double as confetti. Order ahead or book a cozy table.</p>
+
+            <div style="display:flex;gap:12px;align-items:center">
+              <a class="btn neon" href="#menu">See Menu</a>
+              <a class="btn" style="background:transparent;border:2px solid rgba(11,10,30,0.06);">Gift Card</a>
+            </div>
+
+            <div style="margin-top:18px;font-size:13px;color:#444">Open today • 11:00 — 22:30</div>
+          </div>
+        </div>
+
+        <aside class="card" aria-hidden="false">
+          <div style="display:flex;align-items:center;justify-content:space-between">
+            <div>
+              <div class="muted">Chef's special</div>
+              <img src="food5.png" alt="Garden Rainbow Bowl">
+              <h3 style="margin:8px 0 0 0">Sunset Citrus Salmon</h3>
+              <div class="muted">Citrus glaze • Herb quinoa • Microgreens</div>
+            </div>
+            <div style="text-align:right">
+              <div class="price">₹499</div>
+              <div style="margin-top:8px"><a class="btn neon" href="#reserve">Order</a></div>
+            </div>
+          </div>
+        </aside>
+
+        <div class="floaters" aria-hidden="true">
+          <div class="food t1">🍣</div>
+          <div class="food t2">🍰</div>
+          <div class="food t3">🍹</div>
+        </div>
+      </section>
+
+      <section id="menu">
+        <h2 style="margin-top:6px">Menu highlights</h2>
+        <p class="muted">Hand-picked dishes that are colorful on the plate and kind to the planet.</p>
+
+        <div class="menu">
+          <article class="item card-flip">
+            <div class="ribbon">Popular</div>
+            <img src="food1.png" alt="Garden Rainbow Bowl">
+            <h3>Garden Rainbow Bowl</h3>
+            <p>Roasted veggies, turmeric rice, tahini drizzle.</p>
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <div class="price">₹249</div>
+              <button class="btn">Add</button>
+            </div>
+          </article>
+
+          <article class="item card-flip">
+            <img src="food2.png" alt="Garden Rainbow Bowl">
+            <h3>Spicy Mango Tacos</h3>
+            <p>Charred corn tortillas, pico, mango salsa.</p>
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <div class="price">₹199</div>
+              <button class="btn">Add</button>
+            </div>
+          </article>
+
+          <article class="item card-flip">
+            <img src="food3.png" alt="Garden Rainbow Bowl">
+            <h3>Glow Pasta</h3>
+            <p>Beetroot cream, lemon zest, toasted almonds.</p>
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <div class="price">₹299</div>
+              <button class="btn">Add</button>
+            </div>
+          </article>
+
+          <article class="item card-flip">
+            <h3>Charcoal Flatbread</h3>
+            <p>Smoky baba ganoush, pickled onions, feta.</p>
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <div class="price">₹189</div>
+              <button class="btn">Add</button>
+            </div>
+          </article>
+
+          <article class="item card-flip">
+            <h3>Neon Lemon Tart</h3>
+            <p>Light meringue, zesty curd with edible glitter (food safe).</p>
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <div class="price">₹159</div>
+              <button class="btn">Add</button>
+            </div>
+          </article>
+
+          <article class="item card-flip">
+            <h3>Warm Chai Panna</h3>
+            <p>Creamy chai panna cotta, cinnamon crumble.</p>
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <div class="price">₹169</div>
+              <button class="btn">Add</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" style="margin-top:28px">
+        <h2>About us</h2>
+        <p class="muted">Bloom & Bite is a small kitchen on a big mission: make food joyful and sustainable. We rotate seasonal plates and partner with local producers.</p>
+      </section>
+
+      <footer>
+        <div>
+          <strong>Bloom & Bite</strong>
+          <div class="muted">123 Palette Lane • Open daily</div>
+        </div>
+        <div style="text-align:right">
+          <div class="muted">Follow us</div>
+          <div style="margin-top:8px">Instagram • Twitter • Facebook</div>
+        </div>
+      </footer>
+    </main>
+  </div>
+  <script src="Food.js"></script>
+</body>
+</html>
